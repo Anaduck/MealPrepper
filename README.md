@@ -19,13 +19,17 @@ Enter your current weight, target weight, weight goal (lose/maintain/gain), week
 
 ### Installation
 
-1. Clone the repository:
+1. Clone the repository — this creates a new folder automatically:
    ```
-   git clone <your-repo-url>
-   cd mealprepper
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
    ```
 
-2. Install dependencies:
+2. Navigate into the newly created folder:
+   ```
+   cd YOUR_REPO_NAME
+   ```
+
+3. Install dependencies:
    ```
    npm install
    ```
