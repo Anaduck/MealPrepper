@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "input": {
+      "weightGoal": "lose",
+      "currentWeight": 200,
+      "targetWeight": 175,
+      "weeklyBudget": 60,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "none"
+    },
+    "expectedBudgetMax": 60,
+    "expectedCalorieRange": [1600, 2000],
+    "description": "Standard weight loss, moderate budget"
+  },
+  {
+    "id": 2,
+    "input": {
+      "weightGoal": "lose",
+      "currentWeight": 180,
+      "targetWeight": 160,
+      "weeklyBudget": 40,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "none"
+    },
+    "expectedBudgetMax": 40,
+    "expectedCalorieRange": [1400, 1800],
+    "description": "Weight loss, tight budget"
+  },
+  {
+    "id": 3,
+    "input": {
+      "weightGoal": "maintain",
+      "currentWeight": 150,
+      "targetWeight": 150,
+      "weeklyBudget": 75,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "vegetarian"
+    },
+    "expectedBudgetMax": 75,
+    "expectedCalorieRange": [1500, 1900],
+    "description": "Maintenance, vegetarian"
+  },
+  {
+    "id": 4,
+    "input": {
+      "weightGoal": "gain",
+      "currentWeight": 140,
+      "targetWeight": 160,
+      "weeklyBudget": 80,
+      "mealsPerDay": 4,
+      "dietaryRestrictions": "none"
+    },
+    "expectedBudgetMax": 80,
+    "expectedCalorieRange": [1900, 2400],
+    "description": "Muscle gain, 4 meals per day"
+  },
+  {
+    "id": 5,
+    "input": {
+      "weightGoal": "lose",
+      "currentWeight": 220,
+      "targetWeight": 190,
+      "weeklyBudget": 50,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "gluten-free"
+    },
+    "expectedBudgetMax": 50,
+    "expectedCalorieRange": [1700, 2100],
+    "description": "Weight loss, gluten-free, tight budget"
+  },
+  {
+    "id": 6,
+    "input": {
+      "weightGoal": "maintain",
+      "currentWeight": 170,
+      "targetWeight": 170,
+      "weeklyBudget": 100,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "none"
+    },
+    "expectedBudgetMax": 100,
+    "expectedCalorieRange": [1700, 2100],
+    "description": "Maintenance, generous budget"
+  },
+  {
+    "id": 7,
+    "input": {
+      "weightGoal": "lose",
+      "currentWeight": 160,
+      "targetWeight": 145,
+      "weeklyBudget": 55,
+      "mealsPerDay": 2,
+      "dietaryRestrictions": "no pork"
+    },
+    "expectedBudgetMax": 55,
+    "expectedCalorieRange": [1200, 1600],
+    "description": "Weight loss, 2 meals per day, no pork"
+  },
+  {
+    "id": 8,
+    "input": {
+      "weightGoal": "gain",
+      "currentWeight": 155,
+      "targetWeight": 175,
+      "weeklyBudget": 90,
+      "mealsPerDay": 4,
+      "dietaryRestrictions": "no dairy"
+    },
+    "expectedBudgetMax": 90,
+    "expectedCalorieRange": [2000, 2600],
+    "description": "Muscle gain, no dairy, 4 meals"
+  },
+  {
+    "id": 9,
+    "input": {
+      "weightGoal": "lose",
+      "currentWeight": 250,
+      "targetWeight": 200,
+      "weeklyBudget": 70,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "none"
+    },
+    "expectedBudgetMax": 70,
+    "expectedCalorieRange": [2000, 2500],
+    "description": "Significant weight loss goal, higher starting weight"
+  },
+  {
+    "id": 10,
+    "input": {
+      "weightGoal": "maintain",
+      "currentWeight": 130,
+      "targetWeight": 130,
+      "weeklyBudget": 45,
+      "mealsPerDay": 3,
+      "dietaryRestrictions": "vegan"
+    },
+    "expectedBudgetMax": 45,
+    "expectedCalorieRange": [1300, 1700],
+    "description": "Maintenance, vegan, very tight budget"
+  }
+]

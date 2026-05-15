@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Review New Project Files",
+  "description": "When a new file is added to the workspace, review its contents and determine what needs to be done to help build the AI project website",
+  "version": "1",
+  "when": {
+    "type": "fileCreated",
+    "patterns": [
+      "**/*"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A new file has been added to the project. Read the file, understand its contents and purpose, and determine what actions need to be taken to help build the website. If it's a design file, spec, or requirements doc, outline a plan. If it's code, review it and suggest or implement next steps. Be proactive and helpful."
+  }
+}
