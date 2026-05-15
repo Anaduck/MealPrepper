@@ -1,14 +1,14 @@
 # MealPrepper!!
 
-An AI-powered weekly meal planner that generates a personalized 7-day meal plan based on your weight goals and grocery budget.
+A meal planner that generates a week-long meal plan based on user defined weight goals, diet preferences, and budget constraints.
 
 ## What it does
 
-Enter your current weight, target weight, weight goal (lose/maintain/gain), weekly grocery budget, and dietary restrictions. The app:
+Enter your current weight, target weight, weight goal (lose/maintain/gain), weekly grocery budget, and dietary restrictions. 
 
-1. Generates a 7-day meal plan tailored to your calorie needs and budget
-2. Automatically validates the plan against your goals — and regenerates if it doesn't meet them (up to 3 attempts)
-3. Lets you refine the plan through a chat interface ("swap Tuesday dinner", "make it cheaper", etc.)
+1. Press "Generate My Meal Plan" and the website will begin creating a 7-day meal plan tailored to the calorie needs and budget
+2. The app will automatically validate the plan against your goals, and recreates the plan if it doesn't meet them (up to 3 attempts)
+3. Lets you refine the plan through simple interface bubbles ("swap Tuesday dinner", "make it cheaper", etc.)
 
 ## Setup
 
