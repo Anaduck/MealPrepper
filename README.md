@@ -46,21 +46,27 @@ Enter your current weight, target weight, weight goal (lose/maintain/gain), week
 npm run dev
 ```
 
-Then open [http://localhost:5173](http://localhost:5173) in your browser.
+Then open the URL shown in the terminal (typically `http://localhost:5173`) in your browser.
+
+## Running the eval
+
+```
+node eval/eval.js
+```
 
 ## Project structure
 
 ```
 src/
   components/
-    MealPlanForm.jsx      # User input form
+    MealPlanForm.jsx      # User input form with sliders and timeline
     MealPlanDisplay.jsx   # Meal plan and shopping list output
-    ChatPanel.jsx         # Multi-turn chat for refining the plan
+    RefinePanel.jsx       # Quick-action buttons to refine the plan
     LoadingState.jsx      # Loading indicator with stage feedback
   services/
-    openai.js             # All OpenAI API calls (generate, validate, chat)
+    openai.js             # All OpenAI API calls (generate, validate, refine)
   App.jsx                 # Main app logic and state
 eval/
   eval.js                 # Evaluation script
-  test_cases.json         # Labeled test cases
+  test_cases.json         # 10 labeled test cases
 ```
